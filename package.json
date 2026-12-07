@@ -19,14 +19,14 @@
     "fast-xml-parser": "^5.12.1",
     "fflate": "^0.8.2",
     "imapflow": "^2.12.2",
-    "maxmind": "^5.1.0",
+    "maxmind": "^5.1.1",
     "qrcode": "^1.5.4",
-    "tldts": "^7.5.5"
+    "tldts": "^7.6.4"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.65.1",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0"
+    "@playwright/test": "^1.65.2",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
   }
 }
